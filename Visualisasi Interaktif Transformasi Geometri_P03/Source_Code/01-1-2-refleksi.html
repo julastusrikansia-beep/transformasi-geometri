@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Refleksi</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            }
+        };
+    </script>
+
+    <script async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+
+</head>
+
+<body>
+
+<div class="header reveal">
+    <h1>Refleksi (Pencerminan)</h1>
+</div>
+
+<div class="materi-container">
+
+    <div class="card reveal">
+        <h2>Pengertian Refleksi</h2>
+        <p>
+            Refleksi adalah transformasi yang memindahkan titik atau bangun
+            dengan cara mencerminkan terhadap suatu garis tertentu.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h2>Refleksi terhadap Sumbu-X</h2>
+        <div class="rumus">
+            $$R_x(x,y)=(x,-y)$$
+        </div>
+        <p>
+            Nilai $x$ tetap, sedangkan nilai $y$ berubah tanda.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h2>Refleksi terhadap Sumbu-Y</h2>
+        <div class="rumus">
+            $$R_y(x,y)=(-x,y)$$
+        </div>
+        <p>
+            Nilai $y$ tetap, sedangkan nilai $x$ berubah tanda.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h2>Refleksi terhadap Garis $x = k$ dan $y = k$</h2>
+        
+        <h3>1. Refleksi terhadap Garis $x = k$</h3>
+        <div class="rumus">
+            $$R_{x=k}(x,y) = (2k - x, y)$$
+        </div>
+        <p style="margin-bottom: 20px;">
+            Nilai ordinat ($y$) tetap, sedangkan absis ($x$) berubah menjadi $2k - x$.
+        </p>
+
+        <h3>2. Refleksi terhadap Garis $y = k$</h3>
+        <div class="rumus">
+            $$R_{y=k}(x,y) = (x, 2k - y)$$
+        </div>
+        <p>
+            Nilai absis ($x$) tetap, sedangkan ordinat ($y$) berubah menjadi $2k - y$.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h2>Contoh Soal</h2>
+        <p>
+            $$Titik\ A(3,4)\ dicerminkan\ terhadap\ sumbu-X.\ Tentukan\ bayangan\ titik\ A!$$
+        </p>
+        
+        <p><strong>Penyelesaian:</strong></p>
+        <p>
+            Diketahui: <br>
+            Titik asal $A(x,y) = A(3,4)$
+        </p>
+        
+        <p>
+            Rumus Refleksi terhadap Sumbu-X: <br>
+            $$R_x(x,y) = (x, -y)$$
+        </p>
+        
+        <p>
+            Maka: <br>
+            $$A(3,4) \rightarrow A'(3, -4)$$
+        </p>
+        <p>
+            Jadi, bayangan titik A adalah <strong>$A'(3,-4)$</strong>.
+        </p>
+    </div>
+
+    <div class="card reveal">
+    <h2>Contoh Kehidupan Sehari-hari</h2>
+    
+    <div class="contoh-grid">
+        <div class="contoh-item">
+            <p><strong>1. Bayangan pada Cermin</strong></p>
+            <img src="assets/img/Ilustrasi refleksi Geometri.png" alt="Refleksi Cermin" class="img-contoh">
+        </div>
+
+        <div class="contoh-item">
+            <p><strong>2. Pantulan pada Air</strong></p>
+            <img src="assets/img/Ilustrasi refleksi Geometri 2.png" alt="Refleksi Air" class="img-contoh">
+        </div>
+
+        <div class="contoh-item">
+            <p><strong>3. Pantulan Cahaya</strong></p>
+            <img src="assets/img/Ilustrasi refleksi Geometri 3.png" alt="Refleksi Cahaya" class="img-contoh">
+        </div>
+    </div>
+</div>
+
+    <div class="next-prev">
+        <a href="01-1-1-translasi.html">← Translasi</a>
+        <a href="01-1-3-rotasi.html">Rotasi →</a>
+    </div>
+
+</div>
+
+<script src="assets/js/scroll-animation.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker aktif'))
+        .catch(err => console.error(err));
+}
+</script>
+</body>
+</html>

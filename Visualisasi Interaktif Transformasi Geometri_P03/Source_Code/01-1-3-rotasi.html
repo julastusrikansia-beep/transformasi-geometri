@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Rotasi</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+
+</head>
+
+<body>
+
+<div class="header reveal">
+    <h1>Rotasi (Perputaran)</h1>
+</div>
+
+<div class="materi-container">
+
+    <div class="card reveal">
+        <h2>Pengertian Rotasi</h2>
+        <p>
+            Rotasi adalah transformasi berupa perputaran suatu titik atau bangun terhadap pusat tertentu dengan besar sudut tertentu.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h2>Rumus Lengkap Rotasi dengan Pusat $O(0,0)$</h2>
+        <div class="tabel-rumus-wrapper">
+            <table class="tabel-rumus">
+                <thead>
+                    <tr>
+                        <th>Titik Awal</th>
+                        <th>Sudut Rotasi</th>
+                        <th>Arah Rotasi</th>
+                        <th>Bayangan Hasil</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>$(x,y)$</td><td>$-90^\circ$</td><td>Searah jarum jam</td><td>$(y,-x)$</td></tr>
+                    <tr><td>$(x,y)$</td><td>$90^\circ$</td><td>Berlawanan arah</td><td>$(-y,x)$</td></tr>
+                    <tr><td>$(x,y)$</td><td>$180^\circ$</td><td>Searah/Berlawanan</td><td>$(-x,-y)$</td></tr>
+                    <tr><td>$(x,y)$</td><td>$-270^\circ$</td><td>Searah jarum jam</td><td>$(-y,x)$</td></tr>
+                    <tr><td>$(x,y)$</td><td>$270^\circ$</td><td>Berlawanan arah</td><td>$(y,-x)$</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card reveal">
+        <h2>Rumus Umum (Sudut $\theta$)</h2>
+        <p>Jika dirotasikan dengan sudut $\theta$ terhadap pusat $(0,0)$:</p>
+        <div class="rumus">
+            $$R_{\theta}(x,y) = (x \cos \theta - y \sin \theta, x \sin \theta + y \cos \theta)$$
+        </div>
+    </div>
+
+    <div class="card reveal">
+        <h2>Contoh Soal</h2>
+        <p>
+            $$Titik\ A(2,5)\ dirotasikan\ 90^\circ\ terhadap\ titik\ pusat\ O(0,0).\ Tentukan\ bayangan\ titik\ A!$$
+        </p>
+        
+        <p><strong>Penyelesaian:</strong></p>
+        <p>
+            Diketahui: <br>
+            Titik asal $A(x,y) = A(2,5)$ <br>
+            Sudut rotasi $= 90^\circ$
+        </p>
+        
+        <p>
+            Rumus Rotasi $90^\circ$ terhadap $O(0,0)$: <br>
+            $$(x,y) \rightarrow (-y, x)$$
+        </p>
+        
+        <p>
+            Maka: <br>
+            $$A(2,5) \rightarrow A'(-5, 2)$$
+        </p>
+        <p>
+            Jadi, bayangan titik A adalah <strong>$A'(-5, 2)$</strong>.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h2>Contoh Kehidupan Sehari-hari</h2>
+        <div class="contoh-grid">
+            <div class="contoh-item">
+                <p><strong>1. Kipas Angin</strong></p>
+                <img src="assets/img/Ilustrasi rotasi Geometri 1.png" alt="Rotasi Kipas" class="img-contoh">
+            </div>
+            <div class="contoh-item">
+                <p><strong>2. Jarum Jam</strong></p>
+                <img src="assets/img/Ilustrasi rotasi Geometri 2.png" alt="Rotasi Jam" class="img-contoh">
+            </div>
+            <div class="contoh-item">
+                <p><strong>3. Roda Kendaraan</strong></p>
+                <img src="assets/img/Ilustrasi rotasi Geometri 3.png" alt="Rotasi Roda" class="img-contoh">
+            </div>
+        </div>
+    </div>
+
+    <div class="next-prev">
+        <a href="01-1-2-refleksi.html">← Refleksi</a>
+        <a href="01-1-4-dilatasi.html">Dilatasi →</a>
+    </div>
+
+</div>
+
+<script src="assets/js/scroll-animation.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker aktif'))
+        .catch(err => console.error(err));
+}
+</script>
+</body>
+</html>

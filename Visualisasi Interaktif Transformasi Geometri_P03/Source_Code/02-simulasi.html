@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Transformasi Geometri</title>
+    <link class="sub-css" rel="stylesheet" href="assets/css/simulasi.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+</head>
+<body class="page-enter">
+
+<div class="top-bar">
+    <a href="01-main-menu.html" class="back-circle-link">
+        <button type="button" class="back-circle-btn">←</button>
+    </a>
+    <div class="header">
+        <h1>TRANSFORMASI GEOMETRI</h1>
+    </div>
+</div>
+
+<div class="body-row">
+    <div class="sidebar">
+        <div class="sidebar-label">Jenis Transformasi</div>
+        
+        <div class="dropdown-wrapper">
+            <button class="btn-transform" id="btnDropdown" onclick="toggleDropdown()">
+                <span id="btnLabel">Pilih Transformasi</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="dropdown-menu" id="dropdownMenu">
+                <button class="dropdown-item" onclick="pilihTransformasi(event,'translasi','Translasi')">Translasi</button>
+                <button class="dropdown-item" onclick="pilihTransformasi(event,'refleksi','Refleksi')">Refleksi</button>
+                <button class="dropdown-item" onclick="pilihTransformasi(event,'rotasi','Rotasi')">Rotasi</button>
+                <button class="dropdown-item" onclick="pilihTransformasi(event,'dilatasi','Dilatasi')">Dilatasi</button>
+            </div>
+        </div>
+
+        <div class="sidebar-label">Double klik pada canvas untuk membuat titik.</div>
+        <div class="objek-row">
+            <button id="btnSelesaiBentuk" class="objek-btn">Selesai</button>
+        </div>
+
+        <div class="parameter-panel">
+            <div class="parameter-title">Parameter</div>
+            <div id="latexParameter" class="latex-parameter">
+                \[ Pilih\ Transformasi \]
+            </div>
+
+            <div class="panel-latex-koordinat-sidebar">
+                <div class="latex-box">
+                    <h3>Objek Awal</h3>
+                    <div id="latexAwal"></div>
+                </div>
+                <div class="latex-box">
+                    <h3>Hasil</h3>
+                    <div id="latexHasil"></div>
+                </div>
+            </div>
+
+            <div class="input-group" id="groupA">
+                <label id="labelA">a (sumbu-x)</label>
+                <input type="number" id="nilaiA" value="0">
+            </div>
+            <div class="input-group" id="groupB">
+                <label id="labelB">b (sumbu-y)</label>
+                <input type="number" id="nilaiB" value="0">
+            </div>
+
+            <div class="input-group" id="groupPusatDilatasi" style="display: none;">
+                <label>Pusat Dilatasi (a, b)</label>
+                <div style="display: flex; gap: 5px;">
+                    <input type="number" id="dilatasiA" value="0" placeholder="a">
+                    <input type="number" id="dilatasiB" value="0" placeholder="b">
+                </div>
+            </div>
+
+            <div class="input-group" id="groupSudut" style="display: none;">
+                <label>Sudut (°)</label>
+                <input type="number" id="nilaiSudut" value="0">
+            </div>
+
+            <div id="panelRefleksi" style="display:none; flex-direction: column; gap: 14px; width: 100%;">
+                <div class="sidebar-label" style="margin-bottom: -5px;">Pilih Sumbu Refleksi</div>
+                <div class="dropdown-wrapper">
+                    <button class="btn-transform" id="btnDropdownRefleksi" onclick="toggleDropdownRefleksi()">
+                        <span id="labelRefleksi">Sumbu X</span>
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="dropdown-menu" id="dropdownRefleksi">
+                        <button class="dropdown-item" onclick="pilihRefleksi(event,'x','Sumbu X')">Sumbu X</button>
+                        <button class="dropdown-item" onclick="pilihRefleksi(event,'y','Sumbu Y')">Sumbu Y</button>
+                        <button class="dropdown-item" onclick="pilihRefleksi(event,'x=k','Garis x = k')">Garis x = k</button>
+                        <button class="dropdown-item" onclick="pilihRefleksi(event,'y=k','Garis y = k')">Garis y = k</button>
+                    </div>
+                </div>
+                <div class="input-group" id="inputGarisK" style="display: none;">
+                    <label id="labelGarisK">Nilai k</label>
+                    <input type="number" id="nilaiK" value="0">
+                </div>
+            </div>
+
+            <button id="btnTerapkan" class="action-btn apply-btn">TERAPKAN</button>
+
+            <div class="btn-row">
+                <button id="btnReset" class="action-btn reset-btn">RESET</button>
+                <button class="action-btn animasi-btn">ANIMASI</button>
+            </div>
+
+            <div class="toggle-group">
+                <span>Tampilkan Grid</span>
+                <label class="switch">
+                    <input type="checkbox" id="toggle-grid" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="toggle-group">
+                <span>Tampilkan Koordinat</span>
+                <label class="switch">
+                    <input type="checkbox" id="toggle-koordinat" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2 style="color:#ffffff; margin-bottom:15px;">Panel Canvas</h2>
+        <div class="container-kartesius">
+            <div class="kotak-putih"></div>
+            <canvas id="canvas" width="900" height="900"></canvas>
+        </div>
+
+        <a href="03-kuis.html" class="quiz-link">
+            <button type="button" class="quiz-btn">
+                <span class="quiz-icon">🎮</span> MULAI KUIS, GASKAN
+            </button>
+        </a>
+    </div>
+</div>
+
+<script>
+window.MathJax = {
+    tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+};
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script src="assets/js/simulasi.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker aktif'))
+        .catch(err => console.error(err));
+}
+</script>
+</body>
+</html>

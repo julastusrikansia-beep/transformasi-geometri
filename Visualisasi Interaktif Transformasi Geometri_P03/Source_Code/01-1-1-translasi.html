@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Translasi</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- MATHJAX -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            }
+        };
+    </script>
+
+    <script
+        async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+
+</head>
+
+<body>
+
+    <div class="header reveal">
+        <h1>Translasi (Pergeseran)</h1>
+    </div>
+
+    <div class="materi-container">
+
+        <div class="card reveal">
+            <h2>Pengertian Translasi</h2>
+
+            <p>
+                Translasi adalah perubahan posisi suatu titik atau bangun
+                dengan arah dan jarak tertentu tanpa mengubah bentuk maupun ukurannya.
+                Translasi sering disebut sebagai pergeseran.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h2>Rumus Translasi</h2>
+
+            <div class="rumus">
+$$
+T(x,y)=(x+a,y+b)
+$$
+            </div>
+
+            <p>
+                a = pergeseran horizontal<br>
+                b = pergeseran vertikal
+            </p>
+        </div>
+
+        <div class="card reveal">
+    <h2>Contoh Soal</h2>
+    <p>
+        $$Titik\ A(2,3)\ ditranslasikan\ oleh\ T(4,2).\ Tentukan\ bayangan\ titik\ A!$$
+    </p>
+    
+    <p><strong>Penyelesaian:</strong></p>
+    <p>
+        Diketahui: <br>
+        Titik asal $A(x,y) = A(2,3)$ <br>
+        Translasi $T(a,b) = T(4,2)$
+    </p>
+    
+    <p>
+        Rumus Translasi: <br>
+        $$A'(x+a, y+b)$$
+    </p>
+    
+    <p>
+        Maka: <br>
+        $$A'(2+4, 3+2) = A'(6,5)$$
+    </p>
+    <p>
+        Jadi, bayangan titik A adalah <strong>$A'(6,5)$</strong>.
+    </p>
+</div>
+
+        <div class="card reveal">
+    <h2>Contoh dalam Kehidupan Sehari-hari</h2>
+
+    <div class="contoh-grid">
+        <div class="contoh-item">
+            <p><strong>1. Menggeser Kursi</strong></p>
+            <img src="assets/img/Ilustrasi Translasi Geometri 1.png" alt="Menggeser Kursi" class="img-contoh">
+        </div>
+
+        <div class="contoh-item">
+            <p><strong>2. Menggeser Ikon Aplikasi</strong></p>
+            <img src="assets/img/Ilustrasi Translasi Geometri 2.png" alt="Menggeser Ikon Aplikasi" class="img-contoh">
+        </div>
+
+        <div class="contoh-item">
+            <p><strong>3. Menggeser Gambar di Komputer</strong></p>
+            <img src="assets/img/Ilustrasi Translasi Geometri 3.png" alt="Menggeser Gambar di Komputer" class="img-contoh">
+        </div>
+    </div>
+</div>
+
+        <div class="next-prev">
+
+    <a href="01-1-materi-pengantar.html">
+        🏠 Menu Materi
+    </a>
+
+    <a href="01-1-2-refleksi.html">
+        Refleksi →
+    </a>
+
+</div>
+
+    </div>
+    
+    <script src="assets/js/scroll-animation.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker aktif'))
+        .catch(err => console.error(err));
+}
+</script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Menu</title>
+    <link rel="stylesheet" href="assets/css/main-menu.css">
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+</head>
+<body>
+
+    <canvas id="stars"></canvas>
+
+    <div class="header">
+        <h1>Transformasi Geometri</h1>
+    </div>
+
+    <div class="container-tombol">
+        <a href="01-1-materi-pengantar.html" class="btn-menu">
+            <span>Materi Pengantar</span>
+        </a>
+
+        <a href="02-simulasi.html" class="btn-menu">
+            <span>Simulasi</span>
+        </a>
+
+        <a href="03-kuis.html" class="btn-menu">
+            <span>Kuis</span>
+        </a>
+    </div>
+
+    <script src="assets/js/background.js"></script>
+<script src="assets/js/main-menu.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker aktif'))
+        .catch(err => console.error(err));
+}
+</script>
+</body>
+</html>

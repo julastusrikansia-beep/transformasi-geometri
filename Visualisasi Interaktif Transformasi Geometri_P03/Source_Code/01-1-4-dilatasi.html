@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Dilatasi</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+
+</head>
+
+<body>
+
+    <div class="header reveal">
+        <h1>Dilatasi (Perkalian)</h1>
+    </div>
+
+    <div class="materi-container">
+
+        <div class="card reveal">
+            <h2>Pengertian Dilatasi</h2>
+            <p>
+                Dilatasi adalah transformasi yang mengubah ukuran suatu bangun dengan faktor skala tertentu terhadap pusat tertentu tanpa mengubah bentuk dasarnya.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h2>Rumus Dilatasi</h2>
+            
+            <h3>1. Dilatasi terhadap Pusat $O(0,0)$</h3>
+            <div class="rumus">
+                $$D_k(x,y) = (kx, ky)$$
+            </div>
+
+            <h3>2. Dilatasi terhadap Pusat $P(a,b)$</h3>
+            <div class="rumus">
+                $$x' = a + k(x - a)$$
+                $$y' = b + k(y - b)$$
+            </div>
+            <p>
+                Keterangan:<br>
+                $k$ = faktor skala<br>
+                $(a,b)$ = titik pusat dilatasi
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h2>Contoh Soal</h2>
+            <p>
+                $$Titik\ A(2,3)\ didilatasi\ dengan\ faktor\ skala\ 2\ terhadap\ pusat\ O(0,0).\ Tentukan\ bayangan\ titik\ A!$$
+            </p>
+            
+            <p><strong>Penyelesaian:</strong></p>
+            <p>
+                Diketahui: <br>
+                Titik asal $A(x,y) = A(2,3)$ <br>
+                Faktor skala $k = 2$
+            </p>
+            
+            <p>
+                Rumus Dilatasi terhadap pusat $O(0,0)$: <br>
+                $$D_k(x,y) = (kx, ky)$$
+            </p>
+            
+            <p>
+                Maka: <br>
+                $$A'(2 \times 2, 3 \times 2) = A'(4, 6)$$
+            </p>
+            <p>
+                Jadi, bayangan titik A adalah <strong>$A'(4, 6)$</strong>.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h2>Contoh Kehidupan Sehari-hari</h2>
+            <div class="contoh-grid">
+                <div class="contoh-item">
+                    <p><strong>1. Zoom In/Out Layar</strong></p>
+                    <img src="assets/img/Ilustrasi dilatasi Geometri 1.png" alt="Zoom Layar" class="img-contoh">
+                </div>
+                <div class="contoh-item">
+                    <p><strong>2. Memperbesar Foto</strong></p>
+                    <img src="assets/img/Ilustrasi dilatasi Geometri 2.png" alt="Memperbesar Foto" class="img-contoh">
+                </div>
+                <div class="contoh-item">
+                    <p><strong>3. Skala Peta</strong></p>
+                    <img src="assets/img/Ilustrasi dilatasi Geometri 3.png" alt="Skala Peta" class="img-contoh">
+                </div>
+            </div>
+        </div>
+
+        <div class="next-prev">
+            <a href="01-1-3-rotasi.html">← Rotasi</a>
+            <a href="01-1-materi-pengantar.html">🏠 Menu Materi</a>
+        </div>
+
+    </div>
+
+    <script src="assets/js/scroll-animation.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker aktif'))
+        .catch(err => console.error(err));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Baloo+2:wght@700;800&display=swap');
+
+/* 
+RESET CSS
+ */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* 
+BODY
+ */
+
+body{
+margin:0;
+min-height:100vh;
+background-color:rgb(0,6,34);
+}
+
+/* 
+ANIMASI
+ */
+
+@keyframes slideDownFade{
+from{
+opacity:0;
+transform:translateY(-30px);
+}
+to{
+opacity:1;
+transform:translateY(10px);
+}
+}
+
+@keyframes fadeInUp{
+from{
+opacity:0;
+transform:translate(-50%,-42%);
+}
+to{
+opacity:1;
+transform:translate(-50%,-50%);
+}
+}
+
+@keyframes turunMasuk{
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+to{
+opacity:1;
+transform:translateY(10px);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+/* 
+HEADER & JUDUL
+ */
+
+h1{
+text-align:center;
+color:white;
+font-family:'Russo One',sans-serif;
+font-size:clamp(28px,4vw,52px);
+text-shadow:4px 4px 0 rgba(9,74,254,0.4);
+margin:0;
+animation:turunMasuk 1s ease forwards;
+}
+
+/* 
+MAIN MENU
+ */
+
+.container-tombol{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+display:flex;
+flex-direction:column;
+gap:20px;
+width:320px;
+}
+
+.btn-menu{
+display:block;
+width:100%;
+padding:16px 18px;
+border-radius:18px;
+text-decoration:none;
+text-align:center;
+cursor:pointer;
+font-family:'Baloo 2',sans-serif;
+font-size:18px;
+font-weight:800;
+color:white;
+
+background:
+linear-gradient(
+145deg,
+#4a4a4a,
+#2f2f2f
+);
+
+box-shadow:
+inset 0 1px 0 rgba(255,255,255,0.15),
+0 4px 0 #1b1b1b,
+0 6px 12px rgba(0,0,0,0.4);
+
+transition:all .3s ease;
+
+opacity:0;
+}
+
+.btn-menu:nth-child(1){
+animation:fadeIn .8s ease forwards;
+animation-delay:1s;
+}
+
+.btn-menu:nth-child(2){
+animation:fadeIn .8s ease forwards;
+animation-delay:1.2s;
+}
+
+.btn-menu:hover{
+
+background:
+linear-gradient(
+145deg,
+#1b63d1,
+#0F52BA
+);
+
+transform:translateY(-3px);
+filter:
+drop-shadow(0 0 12px rgba(15,82,186,.9))
+drop-shadow(0 0 24px rgba(15,82,186,.7))
+drop-shadow(0 0 40px rgba(15,82,186,.5));
+box-shadow:
+inset 0 1px 0 rgba(255,255,255,.15),
+0 7px 0 #072c66,
+0 10px 18px rgba(0,0,0,.4);
+}
+
+.btn-menu:active{
+transform:translateY(3px);
+box-shadow:
+inset 0 1px 0 rgba(255,255,255,.15),
+0 1px 0 #072c66,
+0 3px 6px rgba(0,0,0,.4);
+}
+
+/* 
+HERO SECTION
+ */
+
+.hero{
+width:90%;
+max-width:900px;
+margin:40px auto;
+text-align:center;
+color:white;
+animation:slideDownFade 1s ease forwards;
+}
+
+.hero h2{
+font-family:'Baloo 2',sans-serif;
+font-size:2rem;
+color:#4da3ff;
+margin-bottom:15px;
+}
+
+.hero p{
+line-height:1.8;
+opacity:.9;
+}
+
+/* 
+MATERI PENGANTAR
+ */
+
+.container-materi{
+width:90%;
+max-width:1000px;
+margin:60px auto;
+display:grid;
+grid-template-columns: repeat(2, 1fr);
+gap:25px;
+}
+
+.card-materi{
+background:
+linear-gradient(
+145deg,
+#2d2d2d,
+#1a1a1a
+);
+
+border-radius:20px;
+padding:25px;
+color:white;
+text-decoration:none;
+text-align:center;
+transition:.3s;
+box-shadow:
+inset 0 1px 0 rgba(255,255,255,.1),
+0 6px 12px rgba(0,0,0,.4);
+}
+
+.card-materi:hover{
+
+transform:
+translateY(-8px)
+scale(1.03);
+
+border:1px solid #4da3ff;
+
+box-shadow:
+0 0 15px rgba(15,82,186,.7),
+0 0 30px rgba(15,82,186,.5);
+}
+
+.icon-materi{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.card-materi h3{
+font-family:'Baloo 2',sans-serif;
+font-size:24px;
+margin-bottom:10px;
+}
+
+/* 
+HALAMAN MATERI
+ */
+
+.materi-container{
+
+width:90%;
+max-width:1000px;
+margin:40px auto;
+color:white;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:25px;
+margin-bottom:25px;
+box-shadow:
+0 8px 20px rgba(0,0,0,.3);
+}
+
+.card h2{
+
+color:#4da3ff;
+
+margin-bottom:15px;
+
+font-family:'Baloo 2',sans-serif;
+}
+
+/* KOTAK RUMUS */
+
+.rumus{
+margin-top:20px;
+background:rgba(255,255,255,.08);
+border-left:5px solid #4da3ff;
+padding:15px;
+border-radius:10px;
+font-size:22px;
+font-family:'Russo One',sans-serif;
+}
+
+
+/* 
+TOMBOL KEMBALI
+ */
+
+.btn-kembali{
+position: relative;
+z-index: 10;
+display:inline-block;
+margin-top:20px;
+padding:12px 20px;
+border-radius:15px;
+text-decoration:none;
+color:white;
+font-family:'Baloo 2',sans-serif;
+
+background:
+linear-gradient(
+145deg,
+#4a4a4a,
+#2f2f2f
+);
+
+transition:.3s;
+}
+
+.btn-kembali:hover{
+
+background:
+linear-gradient(
+145deg,
+#1b63d1,
+#0F52BA
+);
+
+box-shadow:
+0 0 15px rgba(15,82,186,.8);
+}
+
+/* 
+FOOTER
+ */
+
+footer{
+text-align:center;
+color:white;
+opacity:.8;
+padding:30px;
+margin-top:50px;
+font-size:14px;
+}
+
+.klik {
+    transform: scale(0.95);
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+#stars{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.container,
+.content,
+.main-content,
+.wrapper,
+.kartu-materi,
+.card-materi,
+.header{
+    position: relative;
+    z-index: 1;
+}
+
+.simulasi-wrapper{
+    text-align:center;
+    margin:40px 0 60px;
+}
+
+.btn-simulasi{
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-size:16px;
+    font-weight:600;
+
+    color:#00131a;
+
+    background:linear-gradient(
+        135deg,
+        #00dcff,
+        #00a8ff
+    );
+
+    box-shadow:0 0 20px rgba(0,220,255,.4);
+
+    transition:.3s ease;
+}
+
+.btn-simulasi:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 0 30px rgba(0,220,255,.8);
+}
+
+.btn-simulasi:active{
+    transform:scale(.97);
+}
+
+.materi-img{
+    width:100%;
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:16px;
+
+    margin-bottom:15px;
+
+    transition:0.4s ease;
+}
+
+.card-materi:hover .materi-img{
+    transform:scale(1.05);
+}

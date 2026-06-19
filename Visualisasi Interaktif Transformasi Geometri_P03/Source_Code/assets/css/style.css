@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Baloo+2:wght@700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* 
+BODY
+ */
+
+body{
+margin:0;
+min-height:100vh;
+background-color:rgb(0,6,34);
+}
+.header{
+    text-align:center;
+    padding-top:30px;
+}
+
+.header h1{
+    color:white;
+    font-size:3rem;
+
+    text-shadow:
+        3px 3px 0 #000088;
+}
+
+.container-tombol{
+    margin-top:120px;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:25px;
+}
+
+.btn-menu{
+    width:340px;
+
+    padding:25px;
+
+    text-decoration:none;
+
+    color:white;
+
+    text-align:center;
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+    background:linear-gradient(
+        to right,
+        #555,
+        #333
+    );
+
+    border-radius:20px;
+
+    box-shadow:
+        0 6px 0 #1f1f1f;
+
+    transition:0.3s;
+}
+
+.btn-menu:hover{
+    transform:translateY(-3px);
+}
+
+.btn-menu.klik{
+    transform:scale(0.95);
+    opacity:0.8;
+}
+
+/*
+TOMBOL KEMBALI
+ */
+
+.btn-kembali{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:12px 20px;
+
+border-radius:15px;
+
+text-decoration:none;
+
+color:white;
+
+font-family:'Baloo 2',sans-serif;
+
+background:
+linear-gradient(
+145deg,
+#4a4a4a,
+#2f2f2f
+);
+
+transition:.3s;
+}
+
+.btn-kembali:hover{
+
+background:
+linear-gradient(
+145deg,
+#1b63d1,
+#0F52BA
+);
+
+box-shadow:
+0 0 15px rgba(15,82,186,.8);
+}
+
+.materi-container{
+    width:80%;
+
+    margin:auto;
+
+    margin-top:80px;
+
+    color:white;
+
+    line-height:1.8;
+}
+.materi-container{
+    width:80%;
+    max-width:1000px;
+    margin:50px auto;
+    color:white;
+    line-height:1.8;
+}
+
+.materi-container h2{
+    margin-top:30px;
+    margin-bottom:10px;
+    color:#ffd700;
+}
+
+.materi-container p,
+.materi-container li{
+    font-size:18px;
+}
+
+.materi-container ul{
+    padding-left:25px;
+}
+
+.rumus{
+
+  margin:20px 0;
+
+  padding:20px;
+
+  background:rgba(255,255,255,.08);
+
+  border-left:5px solid #4da3ff;
+
+  border-radius:12px;
+
+  text-align:center;
+
+  overflow-x:auto;
+
+  color:white;
+
+  font-size:1.2rem;
+}
+
+/* 
+ANIMASI SCROLL
+ */
+
+.reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/*  NAVIGASI MATERI  */
+
+.next-prev{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+
+    margin-top:60px;
+    margin-bottom:30px;
+}
+
+.next-prev a{
+    text-decoration:none;
+
+    padding:12px 24px;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:0.3s ease;
+}
+
+.next-prev a:hover{
+    transform:translateY(-3px);
+
+    color:#00dcff;
+
+    border-color:#00dcff;
+
+    box-shadow:0 0 18px rgba(0,220,255,.5);
+}
+
+.next-prev .kosong{
+    visibility:hidden;
+}
+
+@media(max-width:768px){
+
+    .next-prev{
+        flex-direction:column;
+    }
+
+    .next-prev a{
+        text-align:center;
+    }
+
+}
+
+/* 
+TAMBAHAN UNTUK TABEL RUMUS LENGKAP
+ */
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tabel-rumus-wrapper {
+    width: 100%;
+    overflow-x: auto; 
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tabel-rumus {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.02);
+    font-size: 16px;
+}
+
+.tabel-rumus th {
+    background: rgba(77, 163, 255, 0.2); 
+    color: #ffd700; 
+    padding: 14px;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(77, 163, 255, 0.4);
+}
+
+.tabel-rumus td {
+    padding: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    color: #e0e0e0;
+}
+
+.tabel-rumus tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tabel-rumus tr:last-child td {
+    border-bottom: none;
+}
+
+/* 
+TAMBAHAN UNTUK TABEL DAN WADAH RUMUS BARU
+ */
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tabel-rumus-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tabel-rumus {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.02);
+    font-size: 16px;
+}
+
+.tabel-rumus th {
+    background: rgba(77, 163, 255, 0.2);
+    color: #ffd700;
+    padding: 14px;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(77, 163, 255, 0.4);
+}
+
+.tabel-rumus td {
+    padding: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    color: #e0e0e0;
+}
+
+.tabel-rumus tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tabel-rumus tr:last-child td {
+    border-bottom: none;
+}
+
+/* 
+TAMBAHAN UNTUK ILUSTRASI GAMBAR CONTOH TRANSLASI
+ */
+
+.contoh-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.contoh-item {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.contoh-item:hover {
+    transform: translateY(-5px);
+}
+
+.contoh-item p {
+    margin-bottom: 12px;
+    color: #e0e0e0;
+    font-size: 16px !important;
+}
+
+.img-contoh {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    display: block;
+}

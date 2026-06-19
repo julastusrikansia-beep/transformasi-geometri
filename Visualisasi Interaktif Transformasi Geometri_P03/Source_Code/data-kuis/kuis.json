@@ -1,0 +1,168 @@
+{
+  "mudah": [
+    {
+      "id": 1,
+      "materi": "Translasi",
+      "soal": "Titik A(1, 1) ditranslasikan oleh vektor T = [5, 4]. Tentukan koordinat bayangan titik A.",
+      "opsi": ["(5,6)", "(6,5)", "(4,6)", "(7,3)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Hasil diperoleh dengan menambahkan komponen translasi ke koordinat titik asal: A'(1+5, 1+4) = (6,5)."
+    },
+    {
+      "id": 2,
+      "materi": "Translasi",
+      "soal": "Titik B(1, -2) ditranslasikan oleh vektor T = [2, 5]. Hasil translasi titik B adalah...",
+      "opsi": ["(3,3)", "(2,4)", "(3,7)", "(9,3)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Tambahkan vektor translasi pada koordinat awal: B'(1+2, -2+5) = (3,3)."
+    },
+    {
+      "id": 3,
+      "materi": "Translasi",
+      "soal": "Titik C(-3, 5) ditranslasikan oleh vektor T = [4, -2]. Koordinat bayangan titik C adalah...",
+      "opsi": ["(1,3)", "(7,3)", "(1,-7)", "(-1,3)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Penjumlahan titik asal dan vektor: C'(-3+4, 5+(-2)) = (1,3)."
+    },
+    {
+      "id": 4,
+      "materi": "Refleksi",
+      "soal": "Titik P(4, -2) dicerminkan terhadap sumbu-x. Hasil pencerminannya adalah...",
+      "opsi": ["(-4,-2)", "(-4,2)", "(4,2)", "(2,4)"],
+      "jawabanIndex": 2,
+      "pembahasan": "Pencerminan terhadap sumbu-x mengubah tanda koordinat y: (x, y) -> (x, -y). Jadi, (4, -2) menjadi (4,2)."
+    },
+    {
+      "id": 5,
+      "materi": "Refleksi",
+      "soal": "Titik Q(-5, 3) dicerminkan terhadap sumbu-y. Hasil refleksinya adalah...",
+      "opsi": ["(5,3)", "(-5,-3)", "(3,5)", "(5,-3)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Pencerminan terhadap sumbu-y mengubah tanda koordinat x: (x, y) -> (-x, y). Jadi, (-5, 3) menjadi (5,3)."
+    },
+    {
+      "id": 6,
+      "materi": "Refleksi",
+      "soal": "Titik R(2, -6) dicerminkan terhadap sumbu-x. Koordinat bayangannya adalah...",
+      "opsi": ["(-2,-6)", "(2,6)", "(-2,6)", "(6,2)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Refleksi terhadap sumbu-x mengubah tanda koordinat y: (x, y) -> (x, -y). Jadi, (2, -6) menjadi (2,6)."
+    },
+    {
+      "id": 7,
+      "materi": "Rotasi",
+      "soal": "Titik M(3, 2) dirotasikan sebesar 90 derajat berlawanan arah jarum jam terhadap pusat O(0,0). Hasil rotasinya adalah...",
+      "opsi": ["(2,3)", "(-2,3)", "(-3,2)", "(3,-2)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Aturan rotasi +90 derajat terhadap O(0,0) adalah (x, y) -> (-y, x). Jadi, (3, 2) menjadi (-2,3)."
+    },
+    {
+      "id": 8,
+      "materi": "Rotasi",
+      "soal": "Titik N(2, 4) dirotasikan sebesar 90 derajat berlawanan arah jarum jam terhadap pusat O(0,0). Hasil rotasinya adalah...",
+      "opsi": ["(-4,-2)", "(4,-2)", "(2,-4)", "(4,2)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Aturan rotasi +90 derajat terhadap O(0,0) adalah (x, y) -> (-y, x). Jadi, (2, 4) menjadi (-4,2)."
+    },
+    {
+      "id": 9,
+      "materi": "Rotasi",
+      "soal": "Titik K(2, 5) dirotasikan sebesar 90 derajat searah jarum jam terhadap pusat O(0,0). Koordinat bayangannya adalah...",
+      "opsi": ["(5,-2)", "(-5,2)", "(2,-5)", "(-2,-5)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Aturan rotasi -90 derajat (searah jarum jam) terhadap O(0,0) adalah (x, y) -> (y, -x). Jadi, (2, 5) menjadi (5, -2)."
+    },
+    {
+      "id": 10,
+      "materi": "Dilatasi",
+      "soal": "Titik S(2, 3) didilatasi dengan faktor skala 2 terhadap pusat O(0,0). Hasil dilatasinya adalah...",
+      "opsi": ["(4,6)", "(2,6)", "(6,4)", "(1,1.5)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Kalikan koordinat dengan faktor skala k = 2: S'(2*2, 3*2) = (4,6)."
+    },
+    {
+      "id": 11,
+      "materi": "Dilatasi",
+      "soal": "Titik T(-1, 4) didilatasi dengan faktor skala 3 terhadap pusat O(0,0). Hasil dilatasinya adalah...",
+      "opsi": ["(-1,12)", "(-3,12)", "(3,12)", "(-3,4)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Kalikan koordinat dengan faktor skala k = 3: T'(-1*3, 4*3) = (-3,12)."
+    },
+    {
+      "id": 12,
+      "materi": "Dilatasi",
+      "soal": "Titik U(1, 4/3) didilatasi dengan faktor skala 3 terhadap pusat O(0,0). Koordinat bayangannya adalah...",
+      "opsi": ["(12,16)", "(3,4)", "(6,4)", "(2,4)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Kalikan koordinat dengan faktor skala k = 3: U'(1*3, (4/3)*3) = (3,4)."
+    }
+  ],
+  "sedang": [
+    {
+      "id": 1,
+      "materi": "Refleksi Garis x=k",
+      "soal": "Titik A(3, 5) dicerminkan terhadap garis x = 2. Koordinat bayangan titik A adalah...",
+      "opsi": ["(1,5)", "(5,5)", "(-1,5)", "(2,5)"],
+      "jawabanIndex": 0,
+      "pembahasan": "x' = 2k - x = 2(2) - 3 = 1. Koordinat y tetap, sehingga diperoleh bayangan A'(1, 5)."
+    },
+    {
+      "id": 2,
+      "materi": "Refleksi Garis y=k",
+      "soal": "Titik B(-2, 4) dicerminkan terhadap garis y = 1. Koordinat bayangan titik B adalah...",
+      "opsi": ["(-2,-2)", "(-2,2)", "(6,4)", "(2,1)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Koordinat x tetap (-2). Untuk y' = 2k - y = 2(1) - 4 = -2. Maka bayangannya B'(-2, -2)."
+    },
+    {
+      "id": 3,
+      "materi": "Refleksi Garis y=x",
+      "soal": "Titik C(5, -3) dicerminkan terhadap garis y = x. Koordinat bayangan titik C adalah...",
+      "opsi": ["(-3,5)", "(3,-5)", "(-5,3)", "(5,3)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Refleksi terhadap garis y = x membalik posisi koordinat: (x, y) -> (y, x). Jadi, C'(5, -3) menjadi C'(-3, 5)."
+    },
+    {
+      "id": 4,
+      "materi": "Rotasi Pusat O(0,0)",
+      "soal": "Titik D(2, 7) dirotasikan sebesar 180 derajat terhadap pusat O(0,0). Koordinat bayangan titik D adalah...",
+      "opsi": ["(-2,-7)", "(-7,-2)", "(2,-7)", "(-2,7)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Aturan rotasi 180 derajat terhadap pusat O(0,0) adalah (x, y) -> (-x, -y). Maka D'(2, 7) menjadi D'(-2, -7)."
+    },
+    {
+      "id": 5,
+      "materi": "Dilatasi Pusat O(0,0)",
+      "soal": "Titik E(-6, 9) didilatasi terhadap pusat O(0,0) dengan faktor skala 1/3. Koordinat bayangan titik E adalah...",
+      "opsi": ["(-2,3)", "(2,-3)", "(-18,27)", "(-2,9)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Kalikan setiap koordinat awal dengan k = 1/3: E'(-6 * 1/3, 9 * 1/3) = E'(-2, 3)."
+    }
+  ],
+  "sulit": [
+    {
+      "id": 1,
+      "materi": "Komposisi Transformasi",
+      "soal": "Titik P(1, 2) ditranslasikan oleh T = [3, 2] kemudian dilanjutkan refleksi terhadap sumbu-x. Bayangan akhir titik P adalah...",
+      "opsi": ["(4,4)", "(4,-4)", "(-4,4)", "(-4,-4)"],
+      "jawabanIndex": 1,
+      "pembahasan": "Tahap 1 (Translasi): (1+3, 2+2) = (4, 4). Tahap 2 (Refleksi sumbu-x): (4, 4) -> (4, -4)."
+    },
+    {
+      "id": 2,
+      "materi": "Komposisi Transformasi",
+      "soal": "Titik Q(2, -1) dicerminkan terhadap sumbu-y, kemudian dirotasikan 90 derajat berlawanan arah jarum jam terhadap pusat O(0,0). Bayangan akhir titik Q adalah...",
+      "opsi": ["(1,-2)", "(-1,-2)", "(2,1)", "(-2,1)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Tahap 1 (Refleksi sumbu-y): Q(2, -1) -> Q'(-2, -1). Tahap 2 (Rotasi +90): Rumusnya (-y, x), maka Q'(-2, -1) menjadi Q''(-(-1), -2) = (1, -2)."
+    },
+    {
+      "id": 3,
+      "materi": "Komposisi Transformasi",
+      "soal": "Titik R(3, 4) didilatasi dengan faktor skala 2 terhadap pusat O(0,0), kemudian dicerminkan terhadap garis y = -x. Bayangan akhir titik R adalah...",
+      "opsi": ["(-8,-6)", "(-6,-8)", "(8,6)", "(-8,6)"],
+      "jawabanIndex": 0,
+      "pembahasan": "Tahap 1 (Dilatasi k=2): R(3, 4) -> R'(6, 8). Tahap 2 (Refleksi y = -x): Rumusnya (x, y) -> (-y, -x), maka R'(6, 8) menjadi R''(-8, -6)."
+    }
+  ]
+}
